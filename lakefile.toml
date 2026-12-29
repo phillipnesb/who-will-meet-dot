@@ -1,0 +1,8 @@
+name = "dot"
+defaultTargets = ["Relay"]
+
+[[lean_lib]]
+name = "Relay"
+
+[[lean_lib]]
+name = "Challenge"

@@ -1,0 +1,7 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Relay",
+  "theorem_names": ["Relay.one_copy_is_enough", "Relay.limited_copies_cannot_promise", "Relay.enough_for_a_small_group",
+                    "Relay.the_best_chance", "Relay.copying_is_the_only_sure_way"],
+  "permitted_axioms": ["propext", "Quot.sound"]
+}
